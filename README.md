@@ -20,7 +20,7 @@ base profile with an overall length of 100 mm and the required rounded ends.
 3. Draw the mounting holes on the base using the given Ø10 mm hole dimensions and 
 maintain the spacing as shown in the drawing. 
 4. Finish the sketch and use the Extrude command to give the base a thickness of 15 mm.
-<img width="818" height="158" alt="image" src="https://github.com/user-attachments/assets/3f565df8-a593-439c-966e-893f5527a8bb" />
+<img width="761" height="430" alt="image" src="https://github.com/user-attachments/assets/1c74528f-0df9-407e-adb5-8c192deccc61" />
 
 5. On the top surface, create a central circular sketch using the given diameters of Ø60 
 mm, Ø40 mm, Ø30 mm and Ø20 mm.
